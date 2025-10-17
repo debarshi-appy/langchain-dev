@@ -1,0 +1,169 @@
+[{
+    "id": 201,
+    "name": "Hoodie",
+    "type": "variable",
+    "description": "A comfortable cotton hoodie.",
+    "short_description": "Cozy hoodie.",
+    "categories": [{"name": "Clothing"}],
+    "tags": [{"name": "Winter"}, {"name": "Unisex"}],
+    "permalink": "https://example.com/product/hoodie",
+    "variations": [
+        {
+            "id": 301,
+            "sku": "hoodie-red-m",
+            "price": "29.99",
+            "attributes": [{"name": "Color", "option": "Red"}, {"name": "Size", "option": "M"}]
+        },
+        {
+            "id": 302,
+            "sku": "hoodie-blue-l",
+            "price": "32.99",
+            "attributes": [{"name": "Color", "option": "Blue"}, {"name": "Size", "option": "L"}]
+        }
+    ]
+},
+{
+    "id": 202,
+    "name": "Sneakers",
+    "type": "variable",
+    "description": "Lightweight running sneakers made with breathable mesh and cushioned soles for all-day comfort.",
+    "short_description": "Comfortable running sneakers.",
+    "categories": [{"name": "Footwear"}],
+    "tags": [{"name": "Sports"}, {"name": "Unisex"}],
+    "permalink": "https://example.com/product/sneakers",
+    "variations": [
+        {
+            "id": 401,
+            "sku": "sneakers-black-9",
+            "price": "59.99",
+            "attributes": [{"name": "Color", "option": "Black"}, {"name": "Size", "option": "9"}]
+        },
+        {
+            "id": 402,
+            "sku": "sneakers-white-10",
+            "price": "64.99",
+            "attributes": [{"name": "Color", "option": "White"}, {"name": "Size", "option": "10"}]
+        }
+    ]
+},
+{
+    "id": 203,
+    "name": "Denim Jacket",
+    "type": "variable",
+    "description": "Classic denim jacket with button closure and two front pockets.",
+    "short_description": "Stylish denim jacket.",
+    "categories": [{"name": "Clothing"}],
+    "tags": [{"name": "Casual"}, {"name": "Unisex"}],
+    "permalink": "https://example.com/product/denim-jacket",
+    "variations": [
+        {
+            "id": 501,
+            "sku": "denim-jacket-blue-m",
+            "price": "49.99",
+            "attributes": [{"name": "Color", "option": "Blue"}, {"name": "Size", "option": "M"}]
+        },
+        {
+            "id": 502,
+            "sku": "denim-jacket-black-l",
+            "price": "54.99",
+            "attributes": [{"name": "Color", "option": "Black"}, {"name": "Size", "option": "L"}]
+        }
+    ]
+},
+{
+    "id": 204,
+    "name": "Running Shoes",
+    "type": "variable",
+    "description": "High-performance running shoes with breathable upper and shock-absorbing sole.",
+    "short_description": "Durable running shoes.",
+    "categories": [{"name": "Footwear"}],
+    "tags": [{"name": "Sports"}, {"name": "Men"}],
+    "permalink": "https://example.com/product/running-shoes",
+    "variations": [
+        {
+            "id": 503,
+            "sku": "runshoes-gray-8",
+            "price": "69.99",
+            "attributes": [{"name": "Color", "option": "Gray"}, {"name": "Size", "option": "8"}]
+        },
+        {
+            "id": 504,
+            "sku": "runshoes-blue-9",
+            "price": "74.99",
+            "attributes": [{"name": "Color", "option": "Blue"}, {"name": "Size", "option": "9"}]
+        }
+    ]
+},
+{
+    "id": 205,
+    "name": "Graphic T-Shirt",
+    "type": "variable",
+    "description": "Soft cotton T-shirt featuring a modern printed design on the front.",
+    "short_description": "Trendy cotton T-shirt.",
+    "categories": [{"name": "Clothing"}],
+    "tags": [{"name": "Summer"}, {"name": "Casual"}],
+    "permalink": "https://example.com/product/graphic-tshirt",
+    "variations": [
+        {
+            "id": 505,
+            "sku": "tshirt-white-m",
+            "price": "19.99",
+            "attributes": [{"name": "Color", "option": "White"}, {"name": "Size", "option": "M"}]
+        },
+        {
+            "id": 506,
+            "sku": "tshirt-black-l",
+            "price": "21.99",
+            "attributes": [{"name": "Color", "option": "Black"}, {"name": "Size", "option": "L"}]
+        }
+    ]
+},
+{
+    "id": 206,
+    "name": "Travel Backpack",
+    "type": "variable",
+    "description": "Durable backpack with multiple compartments and water-resistant material.",
+    "short_description": "Spacious travel backpack.",
+    "categories": [{"name": "Accessories"}],
+    "tags": [{"name": "Travel"}, {"name": "Outdoor"}],
+    "permalink": "https://example.com/product/travel-backpack",
+    "variations": [
+        {
+            "id": 507,
+            "sku": "backpack-gray-20l",
+            "price": "39.99",
+            "attributes": [{"name": "Color", "option": "Gray"}, {"name": "Capacity", "option": "20L"}]
+        },
+        {
+            "id": 508,
+            "sku": "backpack-green-30l",
+            "price": "44.99",
+            "attributes": [{"name": "Color", "option": "Green"}, {"name": "Capacity", "option": "30L"}]
+        }
+    ]
+},
+{
+    "id": 207,
+    "name": "Smartwatch Pro",
+    "type": "variable",
+    "description": "Advanced smartwatch with heart rate monitor, GPS tracking, and waterproof design.",
+    "short_description": "Fitness smartwatch.",
+    "categories": [{"name": "Electronics"}],
+    "tags": [{"name": "Fitness"}, {"name": "Technology"}],
+    "permalink": "https://example.com/product/smartwatch-pro",
+    "variations": [
+        {
+            "id": 509,
+            "sku": "smartwatch-black",
+            "price": "129.99",
+            "attributes": [{"name": "Color", "option": "Black"}, {"name": "Band", "option": "Silicone"}]
+        },
+        {
+            "id": 510,
+            "sku": "smartwatch-silver",
+            "price": "139.99",
+            "attributes": [{"name": "Color", "option": "Silver"}, {"name": "Band", "option": "Metal"}]
+        }
+    ]
+}
+]
